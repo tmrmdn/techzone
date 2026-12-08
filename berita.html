@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="Berita dan kabar teknologi pilihan dari Techzone.">
+  <title>Berita Teknologi — Techzone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Techzone, kembali ke beranda"><span class="brand-mark" aria-hidden="true">T<span>.</span></span><span>techzone<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+      <a class="nav-link" href="index.html">Beranda</a><a class="nav-link" href="teknologi.html">Teknologi</a><a class="nav-link active" aria-current="page" href="berita.html">Berita</a><a class="nav-link" href="inovasi.html">Inovasi</a><a class="nav-link" href="gadget.html">Gadget</a><a class="nav-link" href="tentang.html">Tentang</a><a class="nav-contact" href="kontak.html">Hubungi kami <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div></header>
+  <main>
+    <section class="news-section section-pad">
+      <div class="container">
+        <div class="section-heading page-heading"><div><p class="section-kicker">UPDATE TERBARU</p><h1>Berita <span class="gradient-text">pilihan.</span></h1></div><p class="section-intro">Kabar, tren, dan perkembangan dunia teknologi yang dirangkum untukmu.</p></div>
+        <div class="news-filters" role="group" aria-label="Filter berita berdasarkan kategori"><button class="news-filter is-active" type="button" data-filter="all" aria-pressed="true">Semua</button><button class="news-filter" type="button" data-filter="AI" aria-pressed="false">AI</button><button class="news-filter" type="button" data-filter="GADGET" aria-pressed="false">Gadget</button><button class="news-filter" type="button" data-filter="INOVASI" aria-pressed="false">Inovasi</button><button class="news-filter" type="button" data-filter="FOTO" aria-pressed="false">Foto</button></div>
+        <div class="news-grid">
+          <article class="news-card news-featured" data-category="AI"><a class="news-image image-ai" href="berita-ai.html" aria-label="Baca berita tentang AI generatif" role="img"><img src="media/kecerdasanbuatan.jpeg" alt=""><span class="image-tag">KECERDASAN BUATAN</span><span class="image-number">01</span></a><div class="news-meta"><span>TEKNOLOGI</span><span>•</span><time datetime="2025-05-14">14 MEI 2025</time><span class="reading-time">5 MENIT BACA</span></div><h2><a href="berita-ai.html">AI generatif memasuki babak baru: lebih personal, lebih intuitif</a></h2><p>Model AI terbaru menghadirkan cara berinteraksi yang terasa semakin alami dan dekat dengan manusia.</p><a class="news-read" href="berita-ai.html">Baca selengkapnya <span>↗</span></a></article>
+          <article class="news-card" data-category="GADGET"><a class="news-image image-gadget" href="berita-gadget.html" aria-label="Baca berita tentang gadget terbaru" role="img"><img src="media/gadget.jpeg" alt=""><span class="image-tag">GADGET</span><span class="image-number">02</span></a><div class="news-meta"><span>GADGET</span><span>•</span><time datetime="2025-05-12">12 MEI 2025</time></div><h2><a href="berita-gadget.html">Perangkat pintar generasi baru yang memahami kebiasaanmu</a></h2><p>Perangkat sehari-hari berkembang menjadi partner personal yang makin adaptif.</p><a class="news-read" href="berita-gadget.html">Baca selengkapnya <span>↗</span></a></article>
+          <article class="news-card" data-category="INOVASI"><a class="news-image image-innovation" href="berita-kuantum.html" aria-label="Baca berita tentang inovasi komputasi kuantum" role="img"><img src="media/kuantum.jpeg" alt=""><span class="image-tag">INOVASI</span><span class="image-number">03</span></a><div class="news-meta"><span>INOVASI</span><span>•</span><time datetime="2025-05-10">10 MEI 2025</time></div><h2><a href="berita-kuantum.html">Komputasi kuantum dan potensinya untuk masa depan</a></h2><p>Menjelajahi pendekatan komputasi baru untuk tantangan yang kompleks.</p><a class="news-read" href="berita-kuantum.html">Baca selengkapnya <span>↗</span></a></article>
+          <article class="news-card news-photo" data-category="FOTO"><div class="news-image image-photo" role="img" aria-label="Foto patung berwajah unik dari koleksi media Techzone"><img src="media/kokgitu.jpg" alt=""><span class="image-tag">GALERI TECHZONE</span><span class="image-number">04</span></div><div class="news-meta"><span>FOTO</span><span>•</span><span>KOLEKSI MEDIA</span></div><h2>Potret unik yang bikin berhenti sejenak</h2><p>Ekspresi dan bentuknya yang tak biasa menghadirkan kejutan kecil di antara kabar teknologi.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">T<span>.</span></span><span>techzone<span class="brand-period">.</span></span></a><p>Menjelajahi masa depan,<br>satu inovasi dalam satu waktu.</p></div><div class="footer-links"><div><span class="footer-heading">JELAJAHI</span><a href="teknologi.html">Teknologi</a><a href="berita.html">Berita terbaru</a><a href="inovasi.html">Inovasi</a></div><div><span class="footer-heading">LEBIH DEKAT</span><a href="gadget.html">Gadget</a><a href="tentang.html">Tentang kami</a><a href="kontak.html">Kontak</a></div></div><a class="back-top" href="berita.html">KEMBALI KE ATAS <span aria-hidden="true">↑</span></a></div><div class="container footer-bottom"><span>© <span id="year">2025</span> TECHZONE. DIBUAT UNTUK MASA DEPAN.</span><span>IDE BESAR. CERITA LEBIH BESAR.</span></div></footer>
+</body>
+</html>
